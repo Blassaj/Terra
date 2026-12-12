@@ -14,7 +14,7 @@ const CONFIG = {
   // Datos que se muestran arriba de la tienda
   datos: [
     { titulo: "Dirección",     texto: "Av. Fundador Casey 373, Pueblo San José" },
-    { titulo: "Horario",       texto: "Martes a sábados, 9 a 12 y 16 a 20 hs" },
+    { titulo: "Horario",       texto: "Lunes 16:30 a 20:30 hs. Martes a sábados, 9:00 a 12:00 y 16:30 a 20:30 hs" },
     { titulo: "Compra mínima", texto: "250 grs por producto" },
     { titulo: "Envío",         texto: "$5.000 en compras superiores a $30.000" },
   ],
